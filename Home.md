@@ -1,2 +1,3 @@
-# p5.js Template PE - wiki
+## Readme translations
 
+- [Japanese](Readme-ja)
